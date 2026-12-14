@@ -19,7 +19,7 @@ Chalablock bloquea anuncios, rastreadores y sitios maliciosos desde el momento e
 - **Autor y mantenimiento:** Joel Chala ([info@chaladev.site](mailto:info@chaladev.site))
 - **Licencia:** [GNU GPLv3](LICENSE.txt)
 - **Privacidad:** [no recopila ningún dato](PRIVACY.md) · [chaladev.site/#privacidad](https://chaladev.site/#privacidad)
-- **Tiendas oficiales:** [Chrome Web Store](https://chromewebstore.google.com/detail/chalablock/ncfjlckbnjhdpcloanfmfjadabnkcbmi) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chalablock/fklbllplpjhgiinbdiibejeolkakklcm) · [Opera Add-ons](https://addons.opera.com/developer/) *(en preparación)* · Mozilla Firefox AMO (`chalablock`, *en revisión*)
+- **Tiendas oficiales** (estado al 14/12/2026): [Chrome Web Store](https://chromewebstore.google.com/detail/chalablock/ncfjlckbnjhdpcloanfmfjadabnkcbmi) (`1.0.1`) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chalablock/fklbllplpjhgiinbdiibejeolkakklcm) (`1.0.0`; `1.0.1` en revisión) · [Mozilla Firefox Add-ons](https://addons.mozilla.org/firefox/addon/chalablock/) (publicada, `1.0.1`) · [Opera Add-ons](https://addons.opera.com/developer/) *(`1.0.2` enviada, en moderación)*
 
 ## Características
 
@@ -47,10 +47,10 @@ La prueba cubre 11 servicios y 22 comprobaciones. En modo óptimo, el único pun
 
 Instala **Chalablock** directamente desde las tiendas oficiales o carga una compilación manual:
 
-- **Google Chrome Web Store:** [Chalablock en Chrome Web Store](https://chromewebstore.google.com/detail/chalablock/ncfjlckbnjhdpcloanfmfjadabnkcbmi)
-- **Microsoft Edge Add-ons:** [Chalablock en Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chalablock/fklbllplpjhgiinbdiibejeolkakklcm)
-- **Opera Add-ons:** [Complementos de Opera](https://addons.opera.com/developer/) *(en preparación; compatible con el paquete MV3 `store/paquetes/Chalablock_1.0.1.chromium.zip`)*
-- **Mozilla Firefox (AMO):** envío registrado en revisión (`chalablock`, ID `3140225`); paquete `store/paquetes/Chalablock_1.0.1.firefox.zip` (`chalablock@chaladev.site`) también cargable de forma temporal en `about:debugging#/runtime/this-firefox`.
+- **Google Chrome Web Store:** publicada (`1.0.1`) — [Chalablock en Chrome Web Store](https://chromewebstore.google.com/detail/chalablock/ncfjlckbnjhdpcloanfmfjadabnkcbmi)
+- **Microsoft Edge Add-ons:** publicada (`1.0.0`); `1.0.1` en revisión desde el 14/12/2026 — [Chalablock en Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/chalablock/fklbllplpjhgiinbdiibejeolkakklcm)
+- **Opera Add-ons:** `1.0.2` enviada, en moderación (todavía sin ficha pública); [panel](https://addons.opera.com/developer/).
+- **Mozilla Firefox (AMO):** publicada (`1.0.1`) — [ficha en AMO](https://addons.mozilla.org/firefox/addon/chalablock/).
 
 Para instalación manual desde [GitHub Releases](https://github.com/joelchala/Chalablock/releases) o código fuente:
 
@@ -109,9 +109,9 @@ En una compilación local, la extensión desempaquetada queda en `dist/build/uBO
 
 | Mejora | Estado | Qué aporta |
 |---|---|---|
-| Publicación en Chrome Web Store y Edge Add-ons | Publicado | Instalación con un clic y actualizaciones automáticas |
-| Publicación en Mozilla Firefox (AMO) | En revisión | Envío `1.0.1` registrado (`chalablock`, ID `3140225`) desde el árbol único de fuentes |
-| Publicación en Opera Add-ons | En preparación | Distribución en [addons.opera.com](https://addons.opera.com/developer/) con el paquete MV3 `Chalablock_1.0.1.chromium.zip` |
+| Publicación en Chrome Web Store y Edge Add-ons | Publicado (Edge `1.0.1` en revisión) | Instalación con un clic y actualizaciones automáticas |
+| Publicación en Mozilla Firefox (AMO) | Publicado | `1.0.1` (ID `3140225`) desde el árbol único de fuentes |
+| Publicación en Opera Add-ons | En moderación | `1.0.2` enviada en [addons.opera.com](https://addons.opera.com/developer/) |
 | Lista propia para Latinoamérica | Planificado | Dominios publicitarios de medios y sitios de la región que las listas generales no cubren |
 | Traducción completa de los textos propios | Planificado | Ampliar idiomas más allá de español e inglés |
 | Canal propio de reportes | Planificado | Recibir aquí los reportes de sitios en español en vez de enviarlos al proyecto original |
